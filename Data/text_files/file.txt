@@ -1,0 +1,2 @@
+RAG stands for Retrieval-Augmented Generation.
+In simple terms, RAG is a technique that gives an AI model a temporary search engine so it can look up facts from your private documents (or the live internet) before it answers your question.🏛️ Breaking Down the NameTo understand RAG, just look at what each word means in practice:Retrieval: Finding the exact, relevant facts or pages from your document.Augmented: Adding those found facts to your original question to make it better.Generation: Letting the LLM read the facts and write out a natural respons
